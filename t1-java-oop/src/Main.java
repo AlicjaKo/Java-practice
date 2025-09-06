@@ -5,7 +5,7 @@ public class Main {
 		
 		System.out.println(Alicja.sayHi());
 		Alicja.doHomework();
-		System.out.println(laptop.turnOn());
+		System.out.println(Device.turnOn());
 		System.out.println(laptop.getSerialNumber());
 		System.out.println(laptop.functionality());
 	}
